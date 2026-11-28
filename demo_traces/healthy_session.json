@@ -1,0 +1,17 @@
+{
+  "session_id": "claude-092",
+  "events": [
+    {
+      "tool": "read_file",
+      "status": "ok",
+      "tokens": 6500,
+      "cost_usd": 0.08
+    },
+    {
+      "tool": "pytest",
+      "status": "ok",
+      "tokens": 11000,
+      "cost_usd": 0.16
+    }
+  ]
+}

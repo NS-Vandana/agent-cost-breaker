@@ -1,0 +1,23 @@
+{
+  "session_id": "claude-091",
+  "events": [
+    {
+      "tool": "bash",
+      "status": "error",
+      "tokens": 18000,
+      "cost_usd": 0.42
+    },
+    {
+      "tool": "bash",
+      "status": "error",
+      "tokens": 34000,
+      "cost_usd": 0.78
+    },
+    {
+      "tool": "bash",
+      "status": "error",
+      "tokens": 52000,
+      "cost_usd": 1.15
+    }
+  ]
+}
